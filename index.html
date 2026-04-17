@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scotland Q1 2026 Deals</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #dbe2ea;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      line-height: 1.15;
+    }
+    .sub {
+      color: var(--muted);
+      max-width: 850px;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .stat {
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      min-width: 140px;
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr auto;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      font: inherit;
+      color: var(--text);
+    }
+    button {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .table-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 980px;
+    }
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      line-height: 1.45;
+    }
+    th {
+      background: #f8fafc;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      font-size: 0.95rem;
+    }
+    th.sortable {
+      cursor: pointer;
+      user-select: none;
+    }
+    th.sortable:hover {
+      background: #eef3ff;
+    }
+    .deal {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .detail {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 4px;
+    }
+    .pill {
+      display: inline-block;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
+    .foot {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 12px;
+    }
+    .count {
+      padding: 14px 16px;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      background: #fcfdff;
+    }
+    @media (max-width: 900px) {
+      .controls {
+        grid-template-columns: 1fr;
+      }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Scotland Q1 2026 Deals</h1>
+      <div class="sub">
+        Search, filter and sort the quarter one deals list. This page is built from your CSV and is ready for GitHub Pages.
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="totalDeals">0</strong><span>Total deals</span></div>
+        <div class="stat"><strong id="totalSectors">0</strong><span>Sectors</span></div>
+        <div class="stat"><strong>Q1 2026</strong><span>Reporting period</span></div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="Search deal, bidder, vendor or adviser" />
+      <select id="sectorFilter">
+        <option value="">All sectors</option>
+      </select>
+      <select id="sortSelect">
+        <option value="date_desc">Newest first</option>
+        <option value="date_asc">Oldest first</option>
+        <option value="sector_asc">Sector A–Z</option>
+        <option value="deal_asc">Deal A–Z</option>
+      </select>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+
+    <section class="table-card">
+      <div class="count" id="countLine">Loading deals…</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="sortable" data-col="date">Date</th>
+              <th class="sortable" data-col="sector">Sector</th>
+              <th>Deal</th>
+              <th>Advisers</th>
+            </tr>
+          </thead>
+          <tbody id="dealsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="foot">
+      To publish: upload these files to a GitHub repository, then enable GitHub Pages in the repository settings.
+    </div>
+  </div>
+
+  <script>
+    let allDeals = [];
+    let headerSort = null;
+
+    function escapeHtml(value) {
+      return (value || "").replace(/[&<>"']/g, function (char) {
+        return ({ "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;" })[char];
+      });
+    }
+
+    function getSearchBlob(item) {
+      return [
+        item.date,
+        item.sector,
+        item.deal,
+        item.details_text || "",
+        item.advisers || ""
+      ].join(" ").toLowerCase();
+    }
+
+    function sortDeals(data, mode) {
+      const arr = [...data];
+      switch (mode) {
+        case "date_asc":
+          arr.sort((a, b) => (a.date_iso || "").localeCompare(b.date_iso || ""));
+          break;
+        case "sector_asc":
+          arr.sort((a, b) => (a.sector || "").localeCompare(b.sector || "") || (a.date_iso || "").localeCompare(b.date_iso || ""));
+          break;
+        case "deal_asc":
+          arr.sort((a, b) => (a.deal || "").localeCompare(b.deal || ""));
+          break;
+        case "date_desc":
+        default:
+          arr.sort((a, b) => (b.date_iso || "").localeCompare(a.date_iso || ""));
+          break;
+      }
+      return arr;
+    }
+
+    function renderTable() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const sector = document.getElementById("sectorFilter").value;
+      const sortMode = headerSort || document.getElementById("sortSelect").value;
+
+      let filtered = allDeals.filter(item => {
+        const matchesQuery = !query || getSearchBlob(item).includes(query);
+        const matchesSector = !sector || item.sector === sector;
+        return matchesQuery && matchesSector;
+      });
+
+      filtered = sortDeals(filtered, sortMode);
+
+      document.getElementById("countLine").textContent = `${filtered.length} deal${filtered.length === 1 ? "" : "s"} shown`;
+      document.getElementById("dealsBody").innerHTML = filtered.map(item => `
+        <tr>
+          <td><span class="pill">${escapeHtml(item.date)}</span></td>
+          <td>${escapeHtml(item.sector || "")}</td>
+          <td>
+            <div class="deal">${escapeHtml(item.deal || "")}</div>
+            ${item.details && item.details.length ? item.details.map(d => `<div class="detail">${escapeHtml(d)}</div>`).join("") : ""}
+          </td>
+          <td>${item.advisers ? escapeHtml(item.advisers) : "—"}</td>
+        </tr>
+      `).join("");
+    }
+
+    function populateSectorFilter() {
+      const select = document.getElementById("sectorFilter");
+      const sectors = [...new Set(allDeals.map(d => d.sector).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+      select.innerHTML = `<option value="">All sectors</option>` + sectors.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join("");
+      document.getElementById("totalDeals").textContent = allDeals.length;
+      document.getElementById("totalSectors").textContent = sectors.length;
+    }
+
+    async function init() {
+      const response = await fetch("./deals.json");
+      allDeals = await response.json();
+      populateSectorFilter();
+      renderTable();
+
+      document.getElementById("searchInput").addEventListener("input", renderTable);
+      document.getElementById("sectorFilter").addEventListener("change", renderTable);
+      document.getElementById("sortSelect").addEventListener("change", () => {
+        headerSort = null;
+        renderTable();
+      });
+      document.getElementById("resetBtn").addEventListener("click", () => {
+        document.getElementById("searchInput").value = "";
+        document.getElementById("sectorFilter").value = "";
+        document.getElementById("sortSelect").value = "date_desc";
+        headerSort = null;
+        renderTable();
+      });
+
+      document.querySelectorAll("th.sortable").forEach(th => {
+        th.addEventListener("click", () => {
+          const col = th.dataset.col;
+          if (col === "date") headerSort = headerSort === "date_asc" ? "date_desc" : "date_asc";
+          if (col === "sector") headerSort = "sector_asc";
+          renderTable();
+        });
+      });
+    }
+
+    init().catch(err => {
+      document.getElementById("countLine").textContent = "Could not load deals.json";
+      console.error(err);
+    });
+  </script>
+</body>
+</html>

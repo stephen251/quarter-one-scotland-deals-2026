@@ -1,0 +1,377 @@
+[
+  {
+    "sector": "Accommodation & food services",
+    "date": "1 Feb 2026",
+    "deal": "Acquisition of South Eastern Parks (finance: existing / nd)",
+    "details": [
+      "Bidder: WF (Yarm)"
+    ],
+    "advisers": "L - Walker Morris - South Eastern Parks",
+    "date_iso": "2026-02-01",
+    "details_text": "Bidder: WF (Yarm)"
+  },
+  {
+    "sector": "Administration & support services",
+    "date": "12 Jan 2026",
+    "deal": "Acquisition of MiT Energie Holding AG (finance: existing / nd)",
+    "details": [
+      "Bidder: Aggreko"
+    ],
+    "advisers": "L - DLA Piper - Aggreko, Schellenberg Wittmer - Aggreko",
+    "date_iso": "2026-01-12",
+    "details_text": "Bidder: Aggreko"
+  },
+  {
+    "sector": "Construction",
+    "date": "10 Jan 2026",
+    "deal": "Acquisition of Earth Tech LPS (finance: existing / nd)",
+    "details": [
+      "Bidder: Premier Technical Services"
+    ],
+    "advisers": "",
+    "date_iso": "2026-01-10",
+    "details_text": "Bidder: Premier Technical Services"
+  },
+  {
+    "sector": "Construction",
+    "date": "17 Feb 2026",
+    "deal": "Acquisition of Trident Maintenance Services (finance: existing / nd)",
+    "details": [
+      "Bidder: Cardo"
+    ],
+    "advisers": "",
+    "date_iso": "2026-02-17",
+    "details_text": "Bidder: Cardo"
+  },
+  {
+    "sector": "Construction",
+    "date": "3 Mar 2026",
+    "deal": "\u00a318m divestment of Morrison Facilities Services (finance: cash) (EV/EBITDA:7.5)",
+    "details": [
+      "Vendor: Mears"
+    ],
+    "advisers": "",
+    "date_iso": "2026-03-03",
+    "details_text": "Vendor: Mears"
+  },
+  {
+    "sector": "Education",
+    "date": "5 Jan 2026",
+    "deal": "Acquisition of LVN (finance: existing / nd)",
+    "details": [
+      "Bidder: Busy Bees"
+    ],
+    "advisers": "FA - RSM - Busy Bees, L - Eversheds Sutherland",
+    "date_iso": "2026-01-05",
+    "details_text": "Bidder: Busy Bees"
+  },
+  {
+    "sector": "Financial & insurance services",
+    "date": "1 Feb 2026",
+    "deal": "Acquisition of Hamilton Leonard Insurance Brokers (finance: existing / nd)",
+    "details": [
+      "Bidder: JC Roxburgh (Insurance Brokers)"
+    ],
+    "advisers": "L - Charles Wood - Hamilton Leonard Insurance Brokers, Macdonald Henderson - JC Roxburgh (Insurance Brokers)",
+    "date_iso": "2026-02-01",
+    "details_text": "Bidder: JC Roxburgh (Insurance Brokers)"
+  },
+  {
+    "sector": "Financial & insurance services",
+    "date": "9 Feb 2026",
+    "deal": "(Pending) \u00a32700m acquisition of Evelyn Partners (finance: cash) (EV/EBITDA:21)",
+    "details": [
+      "Bidder: NatWest"
+    ],
+    "advisers": "C - Permira - Evelyn Partners, Warburg Pincus - Evelyn Partners, FA - Ardea Partners - NatWest, Bank of America Securities - NatWest, UBS - NatWest, L - Arthur Cox - NatWest",
+    "date_iso": "2026-02-09",
+    "details_text": "Bidder: NatWest"
+  },
+  {
+    "sector": "Financial & insurance services",
+    "date": "16 Feb 2026",
+    "deal": "(Pending) \u00a3750m share buy-back by NatWest (finance: cash)",
+    "details": [],
+    "advisers": "FA - UBS - NatWest",
+    "date_iso": "2026-02-16",
+    "details_text": ""
+  },
+  {
+    "sector": "Human health & social work",
+    "date": "6 Jan 2026",
+    "deal": "Acquisition of Marcuccilli Dental Care (finance: cash, bank debt)",
+    "details": [
+      "Bidder: Lesley Struthers"
+    ],
+    "advisers": "FA - Christie - Lesley Struthers",
+    "date_iso": "2026-01-06",
+    "details_text": "Bidder: Lesley Struthers"
+  },
+  {
+    "sector": "Human health & social work",
+    "date": "30 Jan 2026",
+    "deal": "Acquisition of i2i Optometrists Glasgow (finance: existing / nd)",
+    "details": [
+      "Bidder: Aspecta"
+    ],
+    "advisers": "FA - AAB - i2i Optometrists Glasgow, L - Macdonald Henderson - i2i Optometrists Glasgow, Simons Muirhead & Burton - Aspecta",
+    "date_iso": "2026-01-30",
+    "details_text": "Bidder: Aspecta"
+  },
+  {
+    "sector": "Manufacturing metal and machine products",
+    "date": "4 Feb 2026",
+    "deal": "Acquisition of Zonal Retail Data Systems (finance: existing / nd)",
+    "details": [
+      "Bidder: Volaris Inc"
+    ],
+    "advisers": "",
+    "date_iso": "2026-02-04",
+    "details_text": "Bidder: Volaris Inc"
+  },
+  {
+    "sector": "Manufacturing metal and machine products",
+    "date": "24 Feb 2026",
+    "deal": "\u00a32.5m of development capital for Quantcore Technologies (finance: cash, venture capital)",
+    "details": [],
+    "advisers": "C - Blackfinch Ventures - Quantcore Technologies, PXN Ventures - Quantcore Technologies, Par Fund Management, Par Fund Management - Quantcore Technologies, Quantum Exponential - Quantcore Technologies, STAC Invest - Quantcore Technologies, Scottish Enterprise - Quantcore Technologies, L - Addleshaw Goddard",
+    "date_iso": "2026-02-24",
+    "details_text": ""
+  },
+  {
+    "sector": "Manufacturing metal and machine products",
+    "date": "27 Feb 2026",
+    "deal": "Investor buyout at Martin Precision (finance: cash, venture capital)",
+    "details": [
+      "Bidder: Evity Invest",
+      "Vendor: Martin Precision EOT"
+    ],
+    "advisers": "C - Evity Invest - Evity Invest, FA - Consilium Chartered Accountants - Martin Precision, L - Addleshaw Goddard - Evity Invest, Bellwether Green - Martin Precision",
+    "date_iso": "2026-02-27",
+    "details_text": "Bidder: Evity Invest | Vendor: Martin Precision EOT"
+  },
+  {
+    "sector": "Mining & quarrying",
+    "date": "28 Jan 2026",
+    "deal": "\u00a30.7m rights issue/other issue by Mendell Helium (finance: cash)",
+    "details": [],
+    "advisers": "B - AlbR Capital - Mendell Helium, Fortified Securities - Mendell Helium, SI Capital - Mendell Helium, Stanford Capital Partners - Mendell Helium, FA - Cairn Financial Advisers - Mendell Helium",
+    "date_iso": "2026-01-28",
+    "details_text": ""
+  },
+  {
+    "sector": "Other manufacturing",
+    "date": "12 Jan 2026",
+    "deal": "\u00a313m acquisition of Frobishers Juices (finance: cash)",
+    "details": [
+      "Bidder: AG Barr"
+    ],
+    "advisers": "",
+    "date_iso": "2026-01-12",
+    "details_text": "Bidder: AG Barr"
+  },
+  {
+    "sector": "Other manufacturing",
+    "date": "27 Jan 2026",
+    "deal": "\u00a31m of development capital for Forge Minerals (finance: cash, venture capital)",
+    "details": [],
+    "advisers": "C - Conduit Impact Fund - Forge Minerals, Kappika Ventures - Forge Minerals, Old College Capital - Forge Minerals, One Planet Capital - Forge Minerals, Scottish Enterprise - Forge Minerals, Sustainable Ventures - Forge Minerals",
+    "date_iso": "2026-01-27",
+    "details_text": ""
+  },
+  {
+    "sector": "Other manufacturing",
+    "date": "28 Jan 2026",
+    "deal": "\u00a31.9m of development capital for Nami Surgical (finance: cash, venture capital)",
+    "details": [],
+    "advisers": "C - EOS Advisory - Nami Surgical, Maven Capital Partners - Nami Surgical, Scottish Enterprise - Nami Surgical",
+    "date_iso": "2026-01-28",
+    "details_text": ""
+  },
+  {
+    "sector": "Other manufacturing",
+    "date": "2 Feb 2026",
+    "deal": "\u00a338m acquisition of Fentimans (finance: cash) (EV/EBITDA:1.9)",
+    "details": [
+      "Bidder: AG Barr"
+    ],
+    "advisers": "",
+    "date_iso": "2026-02-02",
+    "details_text": "Bidder: AG Barr"
+  },
+  {
+    "sector": "Other manufacturing",
+    "date": "3 Mar 2026",
+    "deal": "\u00a333m acquisition of BrewDog (finance: existing / nd)",
+    "details": [
+      "Bidder: Tilray Brands Inc"
+    ],
+    "advisers": "A - AlixPartners - BrewDog, FA - Jefferies International - Tilray Brands Inc, L - Proskauer Rose - Tilray Brands Inc",
+    "date_iso": "2026-03-03",
+    "details_text": "Bidder: Tilray Brands Inc"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "12 Jan 2026",
+    "deal": "Acquisition of Lambert Solicitors (finance: existing / nd)",
+    "details": [
+      "Bidder: McKinstry"
+    ],
+    "advisers": "",
+    "date_iso": "2026-01-12",
+    "details_text": "Bidder: McKinstry"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "21 Jan 2026",
+    "deal": "Acquisition of O'Connor Pyne & (finance: existing / nd)",
+    "details": [
+      "Bidder: AAB Business & Tax Advisory"
+    ],
+    "advisers": "",
+    "date_iso": "2026-01-21",
+    "details_text": "Bidder: AAB Business & Tax Advisory"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "28 Jan 2026",
+    "deal": "Acquisition of Quattro Consult (finance: existing / nd, cash)",
+    "details": [
+      "Bidder: Civic Plus"
+    ],
+    "advisers": "FA - Cowgills - Civic Plus, L - Hill Dickinson - Civic Plus",
+    "date_iso": "2026-01-28",
+    "details_text": "Bidder: Civic Plus"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "2 Feb 2026",
+    "deal": "Acquisition of Finops Mission (finance: existing / nd)",
+    "details": [
+      "Bidder: AAB Business & Tax Advisory"
+    ],
+    "advisers": "L - Addleshaw Goddard - AAB Business & Tax Advisory",
+    "date_iso": "2026-02-02",
+    "details_text": "Bidder: AAB Business & Tax Advisory"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "9 Feb 2026",
+    "deal": "(Pending) Acquisition of Kreston Reeves (finance: existing / nd)",
+    "details": [
+      "Bidder: AAB Business & Tax Advisory"
+    ],
+    "advisers": "FA - Rothschild - Kreston Reeves, L - Shoosmiths - Kreston Reeves",
+    "date_iso": "2026-02-09",
+    "details_text": "Bidder: AAB Business & Tax Advisory"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "10 Feb 2026",
+    "deal": "Acquisition of MMG Archbold (finance: existing / nd)",
+    "details": [
+      "Bidder: TC"
+    ],
+    "advisers": "",
+    "date_iso": "2026-02-10",
+    "details_text": "Bidder: TC"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "11 Feb 2026",
+    "deal": "Acquisition of Applied Petroleum Technology AS (finance: existing / nd)",
+    "details": [
+      "Bidder: Elemental Energies"
+    ],
+    "advisers": "",
+    "date_iso": "2026-02-11",
+    "details_text": "Bidder: Elemental Energies"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "12 Feb 2026",
+    "deal": "Investor buyout at Vialex (finance: existing / nd)",
+    "details": [
+      "Bidder: Higgs"
+    ],
+    "advisers": "FA - BDO - Higgs",
+    "date_iso": "2026-02-12",
+    "details_text": "Bidder: Higgs"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "27 Feb 2026",
+    "deal": "Acquisition of Barclay & Co (finance: cash)",
+    "details": [
+      "Bidder: Drummond Laurie"
+    ],
+    "advisers": "L - Macdonald Henderson - Drummond Laurie",
+    "date_iso": "2026-02-27",
+    "details_text": "Bidder: Drummond Laurie"
+  },
+  {
+    "sector": "Professional, scientific & technical activities",
+    "date": "9 Mar 2026",
+    "deal": "\u00a31.58m of development capital for BioCaptiva (finance: cash)",
+    "details": [],
+    "advisers": "",
+    "date_iso": "2026-03-09",
+    "details_text": ""
+  },
+  {
+    "sector": "Property (not construction)",
+    "date": "5 Feb 2026",
+    "deal": "Acquisition of Williams Young McKaig (finance: existing / nd)",
+    "details": [
+      "Bidder: Ryan"
+    ],
+    "advisers": "",
+    "date_iso": "2026-02-05",
+    "details_text": "Bidder: Ryan"
+  },
+  {
+    "sector": "Retail",
+    "date": "30 Jan 2026",
+    "deal": "Acquisition of Retail Business and Assets of i2i Optometrists Glasgow (finance: existing / nd)",
+    "details": [
+      "Bidder: I2ivision",
+      "Vendor: i2i Optometrists Glasgow"
+    ],
+    "advisers": "FA - AAB, AAB - i2i Optometrists Glasgow, L - Macdonald Henderson, Macdonald Henderson - i2i Optometrists Glasgow",
+    "date_iso": "2026-01-30",
+    "details_text": "Bidder: I2ivision | Vendor: i2i Optometrists Glasgow"
+  },
+  {
+    "sector": "Retail",
+    "date": "30 Jan 2026",
+    "deal": "Acquisition of RW Wilson Pharmacy (finance: bank debt)",
+    "details": [
+      "Bidder: JJCH"
+    ],
+    "advisers": "FA - Miah - JJCH, L - McGinn Solicitors - RW Wilson Pharmacy, Mincoffs - JJCH",
+    "date_iso": "2026-01-30",
+    "details_text": "Bidder: JJCH"
+  },
+  {
+    "sector": "Retail",
+    "date": "6 Feb 2026",
+    "deal": "Acquisition of Christies (Fochabers) (finance: existing / nd)",
+    "details": [
+      "Bidder: Alba Trees"
+    ],
+    "advisers": "A - FRP Advisory Trading - Christies (Fochabers), FA - Dow Schofield Watts - Alba Trees, L - Burges Salmon - Alba Trees",
+    "date_iso": "2026-02-06",
+    "details_text": "Bidder: Alba Trees"
+  },
+  {
+    "sector": "Transport & storage",
+    "date": "26 Jan 2026",
+    "deal": "Acquisition of Hills Coaches (finance: existing / nd)",
+    "details": [
+      "Bidder: First"
+    ],
+    "advisers": "",
+    "date_iso": "2026-01-26",
+    "details_text": "Bidder: First"
+  }
+]
